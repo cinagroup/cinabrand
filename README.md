@@ -1,8 +1,21 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/heritage/cinagroup-horizontal-white-832.png">
+    <img src="assets/heritage/cinagroup-horizontal-832.png" width="640" alt="海内集团 CINAGROUP 图文 Logo">
+  </picture>
+</p>
+
 # 海内集团 CinaGroup Brand
 
 海内集团官方通用品牌资产仓库。当前集团标准为 **v2.1.1 传承中文 + Geist 英文**：保留原始左侧图案、蓝色渐变与中文字形，英文 CINAGROUP 使用 **Geist Regular** 轮廓，尖角采用主笔画宽度 **50%** 的圆角半径，**N 字上下内侧的两处锐角保留原状**。中英双行组合等宽、左右对齐，蓝色底板采用边长 **4.6875%** 的等比例圆角。
 
 ![海内集团传承字标套件](assets/heritage/preview.png)
+
+**反白预览（深色背景）**
+
+![海内集团传承字标套件反白版本](assets/readme/heritage-white.png)
+
+以下各套件的反白预览使用深色底方便查看，下载的 PNG / SVG 仍为透明背景。反白版本使用白色文字及 ®，全彩图标保留原色。
 
 ## 传承字标套件
 
@@ -25,6 +38,10 @@
 
 ![海内集团图标与中文套件](assets/heritage/preview-chinese.png)
 
+**反白预览（深色背景）**
+
+![海内集团图标与中文套件反白版本](assets/readme/chinese-white.png)
+
 | 组合 | 黑字 PNG / SVG | 反白 PNG / SVG | 原生尺寸 | 小尺寸 PNG（黑字 / 反白） |
 | --- | --- | --- | --- | --- |
 | 横版图标 + 中文 | [PNG](assets/heritage/cinagroup-chinese.png) / [SVG](assets/heritage/cinagroup-chinese.svg) | [PNG](assets/heritage/cinagroup-chinese-white.png) / [SVG](assets/heritage/cinagroup-chinese-white.svg) | 3328 × 1152 | [832 × 288](assets/heritage/cinagroup-chinese-832.png) / [反白](assets/heritage/cinagroup-chinese-white-832.png) |
@@ -44,6 +61,10 @@
 “海内”直接取自原中文字标的前两字，保留原字形，并与核准的全彩图标组合。提供基础版与带注册标记的 `-registered` 版：注册组合的图标与文字各有一处 ®，独立图标和独立字标各有一处 ®。
 
 ![海内商品字标套件](assets/hainei/preview.png)
+
+**反白预览（深色背景）**
+
+![海内商品字标套件反白版本](assets/readme/hainei-white.png)
 
 | 版式 | 原生尺寸 | 基础版 PNG / SVG | 基础反白 PNG / SVG | ® 版 PNG / SVG | ® 反白 PNG / SVG |
 | --- | --- | --- | --- | --- | --- |
@@ -71,6 +92,10 @@
 
 ![海内仿宋商品字标套件](assets/hainei-fangsong/preview.png)
 
+**反白预览（深色背景）**
+
+![海内仿宋商品字标套件反白版本](assets/readme/hainei-fangsong-white.png)
+
 | 版式 | 原生尺寸 | ® 黑字 PNG / SVG | ® 反白 PNG / SVG | 小尺寸 PNG（黑字 / 反白） |
 | --- | --- | --- | --- | --- |
 | 横版图标 + 海内 | 2432 × 1152 | [PNG](assets/hainei-fangsong/hainei-fangsong-horizontal-registered.png) / [SVG](assets/hainei-fangsong/hainei-fangsong-horizontal-registered.svg) | [PNG](assets/hainei-fangsong/hainei-fangsong-horizontal-registered-white.png) / [SVG](assets/hainei-fangsong/hainei-fangsong-horizontal-registered-white.svg) | [608 × 288](assets/hainei-fangsong/hainei-fangsong-horizontal-registered-608.png) / [反白](assets/hainei-fangsong/hainei-fangsong-horizontal-registered-white-608.png) |
@@ -87,6 +112,10 @@
 “海内”使用 Adobe 官方 **思源宋体 SC Regular 2.003** 的简体中文字形轮廓，图标和文字分别在右上方标注 ®。原始字体文件、官方文件指纹及 OFL 许可证见[字体说明](sources/fonts/source-han-serif/README.md)。
 
 ![海内宋体商品字标套件](assets/hainei-songti/preview.png)
+
+**反白预览（深色背景）**
+
+![海内宋体商品字标套件反白版本](assets/readme/hainei-songti-white.png)
 
 | 版式 | 原生尺寸 | ® 黑字 PNG / SVG | ® 反白 PNG / SVG | 小尺寸 PNG（黑字 / 反白） |
 | --- | --- | --- | --- | --- |
@@ -132,6 +161,7 @@
 - [仿宋轮廓生成器](scripts/fangsong-wordmark.mjs)：从固定的朱雀仿宋字体提取“海内”矢量轮廓，并复用海内套件排版。
 - [宋体轮廓生成器](scripts/songti-wordmark.mjs)：从固定的思源宋体 SC 字体提取“海内”矢量轮廓。
 - [字体轮廓公共生成器](scripts/font-wordmark.mjs)：校验字体来源，保留原始字形和字距；宋体与仿宋共用排版与校验流程。
+- [README 反白预览生成器](scripts/build-readme-previews.mjs)：使用现有透明素材生成深色背景展示图。
 - [CinaSeek 产品契约](products/cinaseek/brand.json)、[术语映射](products/cinaseek/terminology.json)、[界面 Token](products/cinaseek/tokens.css)。
 
 ```bash
